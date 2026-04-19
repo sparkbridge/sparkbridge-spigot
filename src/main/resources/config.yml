@@ -1,0 +1,3 @@
+websocket:
+  port: 8887
+  password: "YourSecretPassword" # 这里的密码会转大写并取MD5

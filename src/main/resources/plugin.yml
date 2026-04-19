@@ -1,0 +1,14 @@
+# 插件在服务器中显示的名称 (不能包含空格)
+name: SparkBridge
+
+# 插件的版本号
+version: 1.0
+
+# 你的插件主类的完整路径 (包名 + 类名)
+main: com.sparkbridge.plugin.MyPlugin
+
+# 声明该插件支持的 Minecraft API 版本 (1.13 以上必须写)
+api-version: '1.13'
+
+# 插件作者 (选填)
+author: SparkBridge
